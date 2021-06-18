@@ -1,5 +1,3 @@
-# Code structure
-
 Here is an overview of the project structure:
 ```
 ├── documentation
