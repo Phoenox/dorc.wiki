@@ -2,4 +2,5 @@
 
 ## Dev corner
 
-[[Code structure]]
+* [[Code structure]]
+* [[F# resources]]
