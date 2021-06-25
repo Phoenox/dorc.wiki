@@ -1,4 +1,4 @@
-To run the server, execute the following command in the `server` directory:
+To run the server, execute the following command in the `client` directory:
 ```
 dotnet watch run
 ```
